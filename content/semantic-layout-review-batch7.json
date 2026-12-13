@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed",
+  "reviewedAt": "2026-12-13T16:51:01.426441+00:00",
+  "renderer": "de-xml-text-structure-v2",
+  "sourceQueueSha256": "41d2a3590700c0c57bd8e7036187aa21fd431e8c81107eb40a10aa02e003ebca",
+  "casesReviewed": 16,
+  "decisionCounts": {
+    "omit-table": 11,
+    "retain": 5
+  },
+  "sourceRecordsReviewed": 7,
+  "sourceDocuments": [
+    {
+      "id": "de-gii-heiz-llbv-20130405124945-e38c4392f4e4",
+      "sourceSlug": "heiz_llbv",
+      "sourceSha256": "e38c4392f4e4dcb0e5f4284a097f8b14836350d4551b1549911fd84fffd44474",
+      "sourceTreeSha256": "f1bb7878e2c21389e970984c3d8693ca2dcf2f31fc3c0926d2a6a11d02dd0f07",
+      "decisions": [
+        {
+          "case": 1,
+          "sourceSlug": "heiz_llbv",
+          "sourceSha256": "e38c4392f4e4dcb0e5f4284a097f8b14836350d4551b1549911fd84fffd44474",
+          "sourceXPath": "/dokumente/norm[29]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "4cf1c7bced9bc5da8230eb445266b51ccb08bbfcc938f0e8b658356826472942",
+          "characters": 1686,
+          "id": "de-gii-heiz-llbv-20130405124945-e38c4392f4e4",
+          "sourcePosition": "/dokumente/children/56/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "ec7020badf67d48f7f66eca559edd4cc0c9f25b4c15b33340b3233a8469de097",
+          "sourceTreeSha256": "f1bb7878e2c21389e970984c3d8693ca2dcf2f31fc3c0926d2a6a11d02dd0f07",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including instructions and normative footnotes within that compound form/table block, omitted; adjacent text outside it retained. Cases9/10 are aligned assessment-item/result tables without a drawn grid; case16 contains multiple boxed tables and their instructions. This is an explicitly partial reproduction; consult the full official annex for omitted instructions."
+        },
+        {
+          "case": 2,
+          "sourceSlug": "heiz_llbv",
+          "sourceSha256": "e38c4392f4e4dcb0e5f4284a097f8b14836350d4551b1549911fd84fffd44474",
+          "sourceXPath": "/dokumente/norm[30]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "d95dd11f71baefcebd07f219ff69691700b04d4edddcd580ca3ce0ec720d5cca",
+          "characters": 1983,
+          "id": "de-gii-heiz-llbv-20130405124945-e38c4392f4e4",
+          "sourcePosition": "/dokumente/children/58/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "966747f938abfab53b6144e4447b1bc7a5bb8ec4e29569e9e2d791e05d17f0c0",
+          "sourceTreeSha256": "f1bb7878e2c21389e970984c3d8693ca2dcf2f31fc3c0926d2a6a11d02dd0f07",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including instructions and normative footnotes within that compound form/table block, omitted; adjacent text outside it retained. Cases9/10 are aligned assessment-item/result tables without a drawn grid; case16 contains multiple boxed tables and their instructions. This is an explicitly partial reproduction; consult the full official annex for omitted instructions."
+        },
+        {
+          "case": 3,
+          "sourceSlug": "heiz_llbv",
+          "sourceSha256": "e38c4392f4e4dcb0e5f4284a097f8b14836350d4551b1549911fd84fffd44474",
+          "sourceXPath": "/dokumente/norm[31]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "13b42d5dd5ba9b26489c8c6b829beddc3e53df423d46bb245b348beb507447b6",
+          "characters": 2130,
+          "id": "de-gii-heiz-llbv-20130405124945-e38c4392f4e4",
+          "sourcePosition": "/dokumente/children/60/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "7b3310e4f5e019f543a246e2a0390518ccf63b86ed97e666d4441f1730bca41e",
+          "sourceTreeSha256": "f1bb7878e2c21389e970984c3d8693ca2dcf2f31fc3c0926d2a6a11d02dd0f07",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including instructions and normative footnotes within that compound form/table block, omitted; adjacent text outside it retained. Cases9/10 are aligned assessment-item/result tables without a drawn grid; case16 contains multiple boxed tables and their instructions. This is an explicitly partial reproduction; consult the full official annex for omitted instructions."
+        },
+        {
+          "case": 4,
+          "sourceSlug": "heiz_llbv",
+          "sourceSha256": "e38c4392f4e4dcb0e5f4284a097f8b14836350d4551b1549911fd84fffd44474",
+          "sourceXPath": "/dokumente/norm[32]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "4e8bddccfd390d98cb5897f32404c684eba431f0db1bd3eb83876ec2e3ad35f4",
+          "characters": 1383,
+          "id": "de-gii-heiz-llbv-20130405124945-e38c4392f4e4",
+          "sourcePosition": "/dokumente/children/62/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "5f0750463663794dbd88313a449db77e4ceb1977a125fcfd6e0eb20bc25d29cd",
+          "sourceTreeSha256": "f1bb7878e2c21389e970984c3d8693ca2dcf2f31fc3c0926d2a6a11d02dd0f07",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including instructions and normative footnotes within that compound form/table block, omitted; adjacent text outside it retained. Cases9/10 are aligned assessment-item/result tables without a drawn grid; case16 contains multiple boxed tables and their instructions. This is an explicitly partial reproduction; consult the full official annex for omitted instructions."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-hkwabfv-20130405125935-156914a5e06b",
+      "sourceSlug": "hkwabfv",
+      "sourceSha256": "156914a5e06b5217dd5df6af40ff16ef3ee4cf322c7f11c59d0a1d2753523838",
+      "sourceTreeSha256": "3ad4414a24aeb59137cb9bf20d32c061de7baf19d26ba6a490bdbd2c7a34e6e3",
+      "decisions": [
+        {
+          "case": 5,
+          "sourceSlug": "hkwabfv",
+          "sourceSha256": "156914a5e06b5217dd5df6af40ff16ef3ee4cf322c7f11c59d0a1d2753523838",
+          "sourceXPath": "/dokumente/norm[12]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "b1ff2a3e52d9a1366c202abd495192b5945d607d74fdbb48a97752c9b225248d",
+          "characters": 1505,
+          "id": "de-gii-hkwabfv-20130405125935-156914a5e06b",
+          "sourcePosition": "/dokumente/children/22/children/1/children/0/children/0/children/0/children/4",
+          "subtreeSha256": "a2209d235596bbc195f4f654105899e0fb976380d66d6c180b78ef6b3f60a1f1",
+          "sourceTreeSha256": "3ad4414a24aeb59137cb9bf20d32c061de7baf19d26ba6a490bdbd2c7a34e6e3",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including instructions and normative footnotes within that compound form/table block, omitted; adjacent text outside it retained. Cases9/10 are aligned assessment-item/result tables without a drawn grid; case16 contains multiple boxed tables and their instructions. This is an explicitly partial reproduction; consult the full official annex for omitted instructions."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-hufbeschlv-20260506175917-2536a2ab3274",
+      "sourceSlug": "hufbeschlv",
+      "sourceSha256": "2536a2ab327419f6c83cf2a27b0184971187a48928e5e137d9cc469ff882b117",
+      "sourceTreeSha256": "046269b965af679c923817dfce075bc5f7b2965d0ec36e835f8d906b5a32e2d2",
+      "decisions": [
+        {
+          "case": 6,
+          "sourceSlug": "hufbeschlv",
+          "sourceSha256": "2536a2ab327419f6c83cf2a27b0184971187a48928e5e137d9cc469ff882b117",
+          "sourceXPath": "/dokumente/norm[33]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "e4f5bd340edc5d6ba01f68c78059e09f394e25ae25acb4ece489ab924813a9a3",
+          "characters": 808,
+          "id": "de-gii-hufbeschlv-20260506175917-2536a2ab3274",
+          "sourcePosition": "/dokumente/children/64/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "46c8dd354897db12cebd2ff1f827c0b24d8dedbbdfc98b5ed84d4edf4e8563ed",
+          "sourceTreeSha256": "046269b965af679c923817dfce075bc5f7b2965d0ec36e835f8d906b5a32e2d2",
+          "decision": "retain",
+          "reason": "Plain textual certificate/signature fields, numbered reporting fields with literal units, or sequential section/paragraph headings. Dotted fill-in fields, side-by-side date/signature labels and literal unit exponents alone are not a table or a displayed equation."
+        },
+        {
+          "case": 7,
+          "sourceSlug": "hufbeschlv",
+          "sourceSha256": "2536a2ab327419f6c83cf2a27b0184971187a48928e5e137d9cc469ff882b117",
+          "sourceXPath": "/dokumente/norm[34]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "d708d5b6333c06222c0920c0907fac5eb3932def4fd5498785bdd469e6ad97ba",
+          "characters": 740,
+          "id": "de-gii-hufbeschlv-20260506175917-2536a2ab3274",
+          "sourcePosition": "/dokumente/children/66/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "02bebee1d8159868122497906f00de47d22c2ab31279d57381e10a3a42eb66b9",
+          "sourceTreeSha256": "046269b965af679c923817dfce075bc5f7b2965d0ec36e835f8d906b5a32e2d2",
+          "decision": "retain",
+          "reason": "Plain textual certificate/signature fields, numbered reporting fields with literal units, or sequential section/paragraph headings. Dotted fill-in fields, side-by-side date/signature labels and literal unit exponents alone are not a table or a displayed equation."
+        },
+        {
+          "case": 8,
+          "sourceSlug": "hufbeschlv",
+          "sourceSha256": "2536a2ab327419f6c83cf2a27b0184971187a48928e5e137d9cc469ff882b117",
+          "sourceXPath": "/dokumente/norm[35]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "cd76ac49e77dfe8199df7cbaa083e7e925f0b563dfe2a822695c2d0f7ac9accf",
+          "characters": 814,
+          "id": "de-gii-hufbeschlv-20260506175917-2536a2ab3274",
+          "sourcePosition": "/dokumente/children/68/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "888a6416c5073ca5592b15751588aff1c9f3f90a141993511ec0f9f648a1cece",
+          "sourceTreeSha256": "046269b965af679c923817dfce075bc5f7b2965d0ec36e835f8d906b5a32e2d2",
+          "decision": "retain",
+          "reason": "Plain textual certificate/signature fields, numbered reporting fields with literal units, or sequential section/paragraph headings. Dotted fill-in fields, side-by-side date/signature labels and literal unit exponents alone are not a table or a displayed equation."
+        },
+        {
+          "case": 9,
+          "sourceSlug": "hufbeschlv",
+          "sourceSha256": "2536a2ab327419f6c83cf2a27b0184971187a48928e5e137d9cc469ff882b117",
+          "sourceXPath": "/dokumente/norm[37]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "b70ac75453363e102f3ac45f20dc63ee0ea8bd22533c4b98e6aa20ab054e94b2",
+          "characters": 1883,
+          "id": "de-gii-hufbeschlv-20260506175917-2536a2ab3274",
+          "sourcePosition": "/dokumente/children/72/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "a0d91c74442504836dcd39552b94213b54eb8e62b6da51fb074cc49701075728",
+          "sourceTreeSha256": "046269b965af679c923817dfce075bc5f7b2965d0ec36e835f8d906b5a32e2d2",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including instructions and normative footnotes within that compound form/table block, omitted; adjacent text outside it retained. Cases9/10 are aligned assessment-item/result tables without a drawn grid; case16 contains multiple boxed tables and their instructions. This is an explicitly partial reproduction; consult the full official annex for omitted instructions."
+        },
+        {
+          "case": 10,
+          "sourceSlug": "hufbeschlv",
+          "sourceSha256": "2536a2ab327419f6c83cf2a27b0184971187a48928e5e137d9cc469ff882b117",
+          "sourceXPath": "/dokumente/norm[38]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "92e3211e0853557c557e4f40dfaba84f10883656ec583c4102fb68c3cb8fd9a7",
+          "characters": 1623,
+          "id": "de-gii-hufbeschlv-20260506175917-2536a2ab3274",
+          "sourcePosition": "/dokumente/children/74/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "8b35619ea21cb95d61896e74193cb8f61d1a97a36d52b4fe5051e1ff8c6b77d6",
+          "sourceTreeSha256": "046269b965af679c923817dfce075bc5f7b2965d0ec36e835f8d906b5a32e2d2",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including instructions and normative footnotes within that compound form/table block, omitted; adjacent text outside it retained. Cases9/10 are aligned assessment-item/result tables without a drawn grid; case16 contains multiple boxed tables and their instructions. This is an explicitly partial reproduction; consult the full official annex for omitted instructions."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-hwwahlo-20250320223511-cf9f2314fcd5",
+      "sourceSlug": "hwwahlo",
+      "sourceSha256": "cf9f2314fcd5a4b75df24abfbe86b4e99c45468e072046f7bed2e4cfa9d303f7",
+      "sourceTreeSha256": "15919383ce4141a10781dcbf89ded39ea733af879d753a2d17efc067c2f2e6ea",
+      "decisions": [
+        {
+          "case": 11,
+          "sourceSlug": "hwwahlo",
+          "sourceSha256": "cf9f2314fcd5a4b75df24abfbe86b4e99c45468e072046f7bed2e4cfa9d303f7",
+          "sourceXPath": "/dokumente/norm[34]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "552e61cb6089a32e0a617cd40eb57c4697e0012f462668b616e322429359c10f",
+          "characters": 1621,
+          "id": "de-gii-hwwahlo-20250320223511-cf9f2314fcd5",
+          "sourcePosition": "/dokumente/children/66/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "655eac1d3f1a2b901d6772340f3a585b7d9d04f604f7d4edd5679c352ecbbd7a",
+          "sourceTreeSha256": "15919383ce4141a10781dcbf89ded39ea733af879d753a2d17efc067c2f2e6ea",
+          "decision": "retain",
+          "reason": "Plain textual certificate/signature fields, numbered reporting fields with literal units, or sequential section/paragraph headings. Dotted fill-in fields, side-by-side date/signature labels and literal unit exponents alone are not a table or a displayed equation."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-bvo-2-20260506174957-7a5fb5c62294",
+      "sourceSlug": "bvo_2",
+      "sourceSha256": "7a5fb5c62294f5dfddecf1d33f0e23a7fe9d494233bcf5aaf1fd9de44d14e1d4",
+      "sourceTreeSha256": "cd204536caf970eb16e61b3a39c6306d285ad35105b35816f5136984cdd2bd2f",
+      "decisions": [
+        {
+          "case": 12,
+          "sourceSlug": "bvo_2",
+          "sourceSha256": "7a5fb5c62294f5dfddecf1d33f0e23a7fe9d494233bcf5aaf1fd9de44d14e1d4",
+          "sourceXPath": "/dokumente/norm[76]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "ebf02b323c78d6ab3068ec44fe5b80b9428da9bb0d11dcb7429170c7fc498351",
+          "characters": 4164,
+          "id": "de-gii-bvo-2-20260506174957-7a5fb5c62294",
+          "sourcePosition": "/dokumente/children/150/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "9c00b0460711a279011b11a8b76a61d552da30009585fd3e7ea3860944cda66e",
+          "sourceTreeSha256": "cd204536caf970eb16e61b3a39c6306d285ad35105b35816f5136984cdd2bd2f",
+          "decision": "retain",
+          "reason": "Plain textual certificate/signature fields, numbered reporting fields with literal units, or sequential section/paragraph headings. Dotted fill-in fields, side-by-side date/signature labels and literal unit exponents alone are not a table or a displayed equation."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-khbv-20250320223503-b60edaad5d9a",
+      "sourceSlug": "khbv",
+      "sourceSha256": "b60edaad5d9a9e9ba48c67dc41d747b26ded9e9bfeb3ba94b01c8a78841a2615",
+      "sourceTreeSha256": "19f40556c1a4dc603d10506e3a4fb2a52bb0589e11d070a915dc5eaae798f276",
+      "decisions": [
+        {
+          "case": 13,
+          "sourceSlug": "khbv",
+          "sourceSha256": "b60edaad5d9a9e9ba48c67dc41d747b26ded9e9bfeb3ba94b01c8a78841a2615",
+          "sourceXPath": "/dokumente/norm[15]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "3c88707419da355f7b45e5d8117599496b14a1d93679d4eba10a5cd90986c87a",
+          "characters": 6187,
+          "id": "de-gii-khbv-20250320223503-b60edaad5d9a",
+          "sourcePosition": "/dokumente/children/28/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "53c7d4c5d35714aadb31a816414c01e42952be5ad84ef131fc267c1ce9c8b562",
+          "sourceTreeSha256": "19f40556c1a4dc603d10506e3a4fb2a52bb0589e11d070a915dc5eaae798f276",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including instructions and normative footnotes within that compound form/table block, omitted; adjacent text outside it retained. Cases9/10 are aligned assessment-item/result tables without a drawn grid; case16 contains multiple boxed tables and their instructions. This is an explicitly partial reproduction; consult the full official annex for omitted instructions."
+        },
+        {
+          "case": 14,
+          "sourceSlug": "khbv",
+          "sourceSha256": "b60edaad5d9a9e9ba48c67dc41d747b26ded9e9bfeb3ba94b01c8a78841a2615",
+          "sourceXPath": "/dokumente/norm[15]/textdaten[1]/text[1]/Content[1]/P[1]/pre[2]",
+          "preTextSha256": "c6b8ffb3022d5a86a0c9b20fd97261869dbe6a96fedfd634e72ed0c8efc8c8d3",
+          "characters": 4537,
+          "id": "de-gii-khbv-20250320223503-b60edaad5d9a",
+          "sourcePosition": "/dokumente/children/28/children/1/children/0/children/0/children/0/children/6",
+          "subtreeSha256": "fc855dd117b1e074df13d8582996e2c134c48e27721b8d2ffcffb24ec5a1e1ae",
+          "sourceTreeSha256": "19f40556c1a4dc603d10506e3a4fb2a52bb0589e11d070a915dc5eaae798f276",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including instructions and normative footnotes within that compound form/table block, omitted; adjacent text outside it retained. Cases9/10 are aligned assessment-item/result tables without a drawn grid; case16 contains multiple boxed tables and their instructions. This is an explicitly partial reproduction; consult the full official annex for omitted instructions."
+        },
+        {
+          "case": 15,
+          "sourceSlug": "khbv",
+          "sourceSha256": "b60edaad5d9a9e9ba48c67dc41d747b26ded9e9bfeb3ba94b01c8a78841a2615",
+          "sourceXPath": "/dokumente/norm[16]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "aeefc33423b99e1f63aadaf60de6600b769f2116ebefd1970cffc467a8765a10",
+          "characters": 5764,
+          "id": "de-gii-khbv-20250320223503-b60edaad5d9a",
+          "sourcePosition": "/dokumente/children/30/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "1d4f94107f978412bf80e3ca986815df33ba5945c129a763beaed666544bf861",
+          "sourceTreeSha256": "19f40556c1a4dc603d10506e3a4fb2a52bb0589e11d070a915dc5eaae798f276",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including instructions and normative footnotes within that compound form/table block, omitted; adjacent text outside it retained. Cases9/10 are aligned assessment-item/result tables without a drawn grid; case16 contains multiple boxed tables and their instructions. This is an explicitly partial reproduction; consult the full official annex for omitted instructions."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-khentgg-20261210215503-5ab534095a8c",
+      "sourceSlug": "khentgg",
+      "sourceSha256": "5ab534095a8c7eb833e36c130d8556e0e0804fc28eb304cb61495b751e314d1e",
+      "sourceTreeSha256": "b51bd7ec2e9d555448e0254b465ed42f1dee15d022dae15a34ae84ae54fbdc0a",
+      "decisions": [
+        {
+          "case": 16,
+          "sourceSlug": "khentgg",
+          "sourceSha256": "5ab534095a8c7eb833e36c130d8556e0e0804fc28eb304cb61495b751e314d1e",
+          "sourceXPath": "/dokumente/norm[34]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "6c4c6da990c95651785db264261d1546059be37da76afed79d27407f771f924f",
+          "characters": 9775,
+          "id": "de-gii-khentgg-20261210215503-5ab534095a8c",
+          "sourcePosition": "/dokumente/children/66/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "09c4391cdb0b5ed04e3c16b39f4faf74a739853e77d1cade97e4a1b0144755c5",
+          "sourceTreeSha256": "b51bd7ec2e9d555448e0254b465ed42f1dee15d022dae15a34ae84ae54fbdc0a",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including instructions and normative footnotes within that compound form/table block, omitted; adjacent text outside it retained. Cases9/10 are aligned assessment-item/result tables without a drawn grid; case16 contains multiple boxed tables and their instructions. This is an explicitly partial reproduction; consult the full official annex for omitted instructions."
+        }
+      ]
+    }
+  ],
+  "policy": "Explicit source-SHA/tree/XPath/subtree/text bound verdict for every eligible pre.11 table/compound-form subtrees omitted with their internal text;5 plain certificate/electoral-form/narrative-list blocks retained. No independently published old page is changed. No old source/rendering is modified."
+}

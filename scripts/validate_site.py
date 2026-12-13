@@ -11,9 +11,12 @@ def load(p):return json.loads(p.read_text(encoding='utf-8-sig'))
 def sha(b):return hashlib.sha256(b).hexdigest()
 documents=load(ROOT/'content/documents.json')['documents'];assert documents
 assert load(ROOT/'additions-catalog.json')['documents']==load(ROOT/'document-manifest.json')['documents']==documents
-initial=load(ROOT/'catalog-shards/de02-20261213-batch6.json');assert initial['totalDocuments']==500 and initial['documents']==documents and len(documents)==500
+initial=load(ROOT/'catalog-shards/de02-20261213-batch6.json');assert initial['totalDocuments']==500 and initial['documents']==documents[:500] and len(documents)==1000
 assert sha((ROOT/'catalog-shards/de02-20261213-batch6.json').read_bytes())=='4fa25048a0ef45e1f4892259e95a977853df3dfb5d118cc345c4003d06825151'
 assert sha((ROOT/'content/semantic-layout-review-batch6.json').read_bytes())=='0ea23866146ce034f3016d1b0cb8dd103a08407fefb47e44695087a96db2c2b5'
+nextpart=load(ROOT/'catalog-shards/de02-20261213-batch7.json');assert nextpart['totalDocuments']==500 and nextpart['documents']==documents[500:1000] and len(documents)==1000
+assert sha((ROOT/'catalog-shards/de02-20261213-batch7.json').read_bytes())=='b7874f2809307512a4ca795f5eb51946199edb04380ce728a06d3fad6ee741b4'
+assert sha((ROOT/'content/semantic-layout-review-batch7.json').read_bytes())=='ac6412971c8708e13224407e6e3e46e30fe2c57bdf7a35ce2dedd79924ee802a'
 pages=list(ROOT.rglob('*.html'));assert len(pages)==len(documents)+5
 ids=set();versions=set();texts=set();canonical=set();links=0
 landing_html=[(ROOT/(prefix+'index.html')).read_text(encoding='utf-8') for prefix in ['','en/','zh/','es/','de/']]
@@ -73,7 +76,7 @@ assert 'User-agent: *\nAllow: /' in (ROOT/'robots.txt').read_text(encoding='utf-
 private=0;leaves=0;omissions=0
 if len(sys.argv) in [2,3]:
     task=Path(sys.argv[1]).resolve();receipts=load(task/'source-receipts.json');review=load(task/'source-review.json')
-    assert review['passed'] and review['allReviewedCandidateMaterialReuseApproved'] and len(review['documents'])==500 and len(documents)==500
+    assert review['passed'] and review['allReviewedCandidateMaterialReuseApproved'] and len(review['documents'])==500 and len(documents)==1000
     originals={r['slug']:r for r in receipts['documents']}
     reviewed={d['id']:{k:v for k,v in d.items() if k!='fragmentFile'} for d in review['documents']}
     selected=[d for d in documents if d['id'] in reviewed]

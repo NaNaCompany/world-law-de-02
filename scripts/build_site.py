@@ -8,9 +8,12 @@ def save(p,v):p.write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n',encodi
 def sha(b):return hashlib.sha256(b).hexdigest()
 registry=load(ROOT/'content/documents.json');documents=registry['documents'];release=load(ROOT/'content/release.json')
 assert len(documents)==registry['totalDocuments'] and len({d['id'] for d in documents})==len(documents)
-initial=load(ROOT/'catalog-shards/de02-20261213-batch6.json');assert initial['totalDocuments']==500 and initial['documents']==documents and len(documents)==500
+initial=load(ROOT/'catalog-shards/de02-20261213-batch6.json');assert initial['totalDocuments']==500 and initial['documents']==documents[:500] and len(documents)==1000
 assert sha((ROOT/'catalog-shards/de02-20261213-batch6.json').read_bytes())=='4fa25048a0ef45e1f4892259e95a977853df3dfb5d118cc345c4003d06825151'
 assert sha((ROOT/'content/semantic-layout-review-batch6.json').read_bytes())=='0ea23866146ce034f3016d1b0cb8dd103a08407fefb47e44695087a96db2c2b5'
+nextpart=load(ROOT/'catalog-shards/de02-20261213-batch7.json');assert nextpart['totalDocuments']==500 and nextpart['documents']==documents[500:1000] and len(documents)==1000
+assert sha((ROOT/'catalog-shards/de02-20261213-batch7.json').read_bytes())=='b7874f2809307512a4ca795f5eb51946199edb04380ce728a06d3fad6ee741b4'
+assert sha((ROOT/'content/semantic-layout-review-batch7.json').read_bytes())=='ac6412971c8708e13224407e6e3e46e30fe2c57bdf7a35ce2dedd79924ee802a'
 prefix=(ROOT/'templates/page-prefix.tpl').read_text(encoding='utf-8');suffix=(ROOT/'templates/page-suffix.tpl').read_text(encoding='utf-8')
 languages={'ko':('', '독일 법령'),'en':('en/','German legislation'),'zh':('zh/','德国法规'),'es':('es/','Legislación alemana'),'de':('de/','Deutsche Gesetze')}
 def page(title,canonical,lang,body):
@@ -37,7 +40,7 @@ for d in documents:
     pending[d['localPath']]=html
 groups={}
 for d in documents:groups.setdefault((d['lawIdentifier'],d['sourceSha256']),[]).append(d)
-assert len(groups)==500
+assert len(groups)==1000
 preferred=[next((d for d in reversed(group) if d.get('renderingRevision')),group[0]) for group in groups.values()]
 items=''
 for group in groups.values():
