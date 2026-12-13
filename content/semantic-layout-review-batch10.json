@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed",
+  "reviewedAt": "2026-12-13T18:31:15.717836+00:00",
+  "renderer": "de-xml-text-structure-v2",
+  "sourceQueueSha256": "417bf16a6a724b9ac524387895df7daca87755825905cd81e8fbc6d8e031ae11",
+  "casesReviewed": 28,
+  "decisionCounts": {
+    "omit-table": 16,
+    "retain": 12
+  },
+  "sourceRecordsReviewed": 11,
+  "sourceDocuments": [
+    {
+      "id": "de-gii-orheinlotsoev-20160819215647-d9919f7ad2a3",
+      "sourceSlug": "orheinlotsoev",
+      "sourceSha256": "d9919f7ad2a38e1a68654f4a9e786af7667eb06249d08f8dfefdf7cbf326b873",
+      "sourceTreeSha256": "bf413ea37ebf8c39224e087ddf909542f6f55fc93ce7985cebd1c1588059bfb4",
+      "decisions": [
+        {
+          "case": 1,
+          "sourceSlug": "orheinlotsoev",
+          "sourceSha256": "d9919f7ad2a38e1a68654f4a9e786af7667eb06249d08f8dfefdf7cbf326b873",
+          "sourceXPath": "/dokumente/norm[7]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "4c4d32153436733e2ce0e7c216586070012479eb8ace2818379151b620ed9b6c",
+          "characters": 270,
+          "id": "de-gii-orheinlotsoev-20160819215647-d9919f7ad2a3",
+          "sourcePosition": "/dokumente/children/12/children/1/children/0/children/0/children/0/children/2",
+          "subtreeSha256": "8ba59a5e7b3b3b1abf1354546bab363b8f50cb36cbbd1abf1d634ea956c67c7e",
+          "sourceTreeSha256": "bf413ea37ebf8c39224e087ddf909542f6f55fc93ce7985cebd1c1588059bfb4",
+          "decision": "omit-table",
+          "reason": "Aligned three-row fee schedule pairing examination/document services with DM amounts. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 2,
+          "sourceSlug": "orheinlotsoev",
+          "sourceSha256": "d9919f7ad2a38e1a68654f4a9e786af7667eb06249d08f8dfefdf7cbf326b873",
+          "sourceXPath": "/dokumente/norm[14]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "b513d48e89adf4cd677ef3d9d9c2f511885f21ab9e52cd62aee4dafa3ba24026",
+          "characters": 5125,
+          "id": "de-gii-orheinlotsoev-20160819215647-d9919f7ad2a3",
+          "sourcePosition": "/dokumente/children/26/children/1/children/0/children/0/children/0/children/1",
+          "subtreeSha256": "b9c828f9054cd06769b424c2202493909c8eeb4a18e5d350a2e70f53f3a27917",
+          "sourceTreeSha256": "bf413ea37ebf8c39224e087ddf909542f6f55fc93ce7985cebd1c1588059bfb4",
+          "decision": "omit-table",
+          "reason": "Medical examination matrix pairs right/left eye and ear measurements and thresholds; the entire compound form includes its internal explanatory notes. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-orthoptaprv-20260506174806-639037671a0d",
+      "sourceSlug": "orthoptaprv",
+      "sourceSha256": "639037671a0d08bfc0092ca28a3ab4ed158fb135eee834a87ee7114f845bdc19",
+      "sourceTreeSha256": "1769bd5713bcb6dd5321f8d5c1621dc08bc7d3ebc377062ca724862770a8b65d",
+      "decisions": [
+        {
+          "case": 3,
+          "sourceSlug": "orthoptaprv",
+          "sourceSha256": "639037671a0d08bfc0092ca28a3ab4ed158fb135eee834a87ee7114f845bdc19",
+          "sourceXPath": "/dokumente/norm[27]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "f5b2e2ba3b82e29e5a1f9c307fa2ccfa0cc4a0e5ec97e0588de84cfa4c52eef1",
+          "characters": 1064,
+          "id": "de-gii-orthoptaprv-20260506174806-639037671a0d",
+          "sourcePosition": "/dokumente/children/52/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "20e133497163abf39956450a1adfaeac10ad5fff893b7649cb32cce10f66733a",
+          "sourceTreeSha256": "1769bd5713bcb6dd5321f8d5c1621dc08bc7d3ebc377062ca724862770a8b65d",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 4,
+          "sourceSlug": "orthoptaprv",
+          "sourceSha256": "639037671a0d08bfc0092ca28a3ab4ed158fb135eee834a87ee7114f845bdc19",
+          "sourceXPath": "/dokumente/norm[28]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "71ce45984ffb770c891924c73b8a1357c8265a7aab0d010a27cdecd5bfe936ea",
+          "characters": 956,
+          "id": "de-gii-orthoptaprv-20260506174806-639037671a0d",
+          "sourcePosition": "/dokumente/children/54/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "72b29394ff3c0fc125ce0b22f56fa4c30c09c61310c92b02b85c84bb1be9648b",
+          "sourceTreeSha256": "1769bd5713bcb6dd5321f8d5c1621dc08bc7d3ebc377062ca724862770a8b65d",
+          "decision": "omit-table",
+          "reason": "Three aligned examination-component/grade rows inside the certificate. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 5,
+          "sourceSlug": "orthoptaprv",
+          "sourceSha256": "639037671a0d08bfc0092ca28a3ab4ed158fb135eee834a87ee7114f845bdc19",
+          "sourceXPath": "/dokumente/norm[31]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "cd2ab9fcb727f1a39336884a0abca3cb0796098764c3a9d47cdd0100db74ad14",
+          "characters": 661,
+          "id": "de-gii-orthoptaprv-20260506174806-639037671a0d",
+          "sourcePosition": "/dokumente/children/60/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "8368dfe7a9ca35dc9164caddd03064543669f46faab0fd33f371e42219e7fa34",
+          "sourceTreeSha256": "1769bd5713bcb6dd5321f8d5c1621dc08bc7d3ebc377062ca724862770a8b65d",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-pbv-20260506175501-3f8e86e1460e",
+      "sourceSlug": "pbv",
+      "sourceSha256": "3f8e86e1460e5d0fcdbd444c80c4879b3ed2097386c094aa66e69264928fc1a6",
+      "sourceTreeSha256": "7141cf6f70df0b37c7c69330fb83de1ec2ff1c0fcb4dae1a02dd3165659ece44",
+      "decisions": [
+        {
+          "case": 6,
+          "sourceSlug": "pbv",
+          "sourceSha256": "3f8e86e1460e5d0fcdbd444c80c4879b3ed2097386c094aa66e69264928fc1a6",
+          "sourceXPath": "/dokumente/norm[16]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "3ca69b713aec00c329bd38504a04c9b059cb3962ed21be19c36e93beed601c76",
+          "characters": 9661,
+          "id": "de-gii-pbv-20260506175501-3f8e86e1460e",
+          "sourcePosition": "/dokumente/children/30/children/1/children/0/children/0/children/0/children/1",
+          "subtreeSha256": "461102deb883e5305acd83a091d698c487b69d41c7221fd45d4dca47cf82f503",
+          "sourceTreeSha256": "7141cf6f70df0b37c7c69330fb83de1ec2ff1c0fcb4dae1a02dd3165659ece44",
+          "decision": "omit-table",
+          "reason": "Multi-column balance sheet with account-group references, amount columns, totals and internal notes. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 7,
+          "sourceSlug": "pbv",
+          "sourceSha256": "3f8e86e1460e5d0fcdbd444c80c4879b3ed2097386c094aa66e69264928fc1a6",
+          "sourceXPath": "/dokumente/norm[17]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "8a8947bc06ee3d24ba4ba5a9e34a4283bfcc7c2c2209a6aeaffe64edcc305a88",
+          "characters": 4372,
+          "id": "de-gii-pbv-20260506175501-3f8e86e1460e",
+          "sourcePosition": "/dokumente/children/32/children/1/children/0/children/0/children/0/children/2",
+          "subtreeSha256": "9d9e988f1509513c35c5f9dedfdb1a91153527b9a970e4b65a8cfa73b5d32f62",
+          "sourceTreeSha256": "7141cf6f70df0b37c7c69330fb83de1ec2ff1c0fcb4dae1a02dd3165659ece44",
+          "decision": "omit-table",
+          "reason": "Multi-column profit-and-loss/account statement with amount columns and totals. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-pbzugv-20240429215504-3604dea523c0",
+      "sourceSlug": "pbzugv",
+      "sourceSha256": "3604dea523c0e32669cc22743dd7f038f8dbf0dca4ea647d94356adc429155c7",
+      "sourceTreeSha256": "7dbff9e7a0f956f465ac5bf7e23be24076aada24458067691650af62737ea071",
+      "decisions": [
+        {
+          "case": 8,
+          "sourceSlug": "pbzugv",
+          "sourceSha256": "3604dea523c0e32669cc22743dd7f038f8dbf0dca4ea647d94356adc429155c7",
+          "sourceXPath": "/dokumente/norm[16]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "a49a709f8f60a2a65d2f5e14694d88d1b935b8f59473407804210ac9eb0dcc0b",
+          "characters": 1932,
+          "id": "de-gii-pbzugv-20240429215504-3604dea523c0",
+          "sourcePosition": "/dokumente/children/30/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "79badf828318e2c546e5700930d0df3b43b68a409b6ac8bc3b40001655f21826",
+          "sourceTreeSha256": "7dbff9e7a0f956f465ac5bf7e23be24076aada24458067691650af62737ea071",
+          "decision": "omit-table",
+          "reason": "Equity-component/amount rows and calculated-total line inside the certificate. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 9,
+          "sourceSlug": "pbzugv",
+          "sourceSha256": "3604dea523c0e32669cc22743dd7f038f8dbf0dca4ea647d94356adc429155c7",
+          "sourceXPath": "/dokumente/norm[17]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "5783d720b9cb95dc6b406bb57d3f5442413dd50597d45636fecd2b6ec8d6b301",
+          "characters": 5538,
+          "id": "de-gii-pbzugv-20240429215504-3604dea523c0",
+          "sourcePosition": "/dokumente/children/32/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "248ed4dbe0e75ef75b5f7dbd8be160ab17e1a767adc06023f3138aa323ee601e",
+          "sourceTreeSha256": "7dbff9e7a0f956f465ac5bf7e23be24076aada24458067691650af62737ea071",
+          "decision": "omit-table",
+          "reason": "Multiple assets/persons/amounts columns, subtotals and total inside the supplementary equity form. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 10,
+          "sourceSlug": "pbzugv",
+          "sourceSha256": "3604dea523c0e32669cc22743dd7f038f8dbf0dca4ea647d94356adc429155c7",
+          "sourceXPath": "/dokumente/norm[20]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "960feebaaee008a1a725c273a5d82bcba25c47a34dfda22a325e9f3579a78779",
+          "characters": 1578,
+          "id": "de-gii-pbzugv-20240429215504-3604dea523c0",
+          "sourcePosition": "/dokumente/children/38/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "cfd3ae41c353c159c85344e6bc28a5fdb004a437049c2cdfc2893d9191321b2c",
+          "sourceTreeSha256": "7dbff9e7a0f956f465ac5bf7e23be24076aada24458067691650af62737ea071",
+          "decision": "omit-table",
+          "reason": "Boxed multi-cell national/chamber/number certificate layout. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-physth-aprv-20260506175945-d95a86fbb488",
+      "sourceSlug": "physth-aprv",
+      "sourceSha256": "d95a86fbb48886c31de937d81588680e5009121cdfef680cedd21b30f2047d10",
+      "sourceTreeSha256": "a60dfbda11929fdb0af2c2d0966fc898ca34aed3dd6fb4363e44d001fae5e28b",
+      "decisions": [
+        {
+          "case": 11,
+          "sourceSlug": "physth-aprv",
+          "sourceSha256": "d95a86fbb48886c31de937d81588680e5009121cdfef680cedd21b30f2047d10",
+          "sourceXPath": "/dokumente/norm[39]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "e53797f69e9e7d609b439582d0a2d95c5a58b8b30a93855a5fa58ae624bc11ea",
+          "characters": 1306,
+          "id": "de-gii-physth-aprv-20260506175945-d95a86fbb488",
+          "sourcePosition": "/dokumente/children/76/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "0ebcbc76f7076109650ca71c09c5b25e8f704590d8006840b170942106b13206",
+          "sourceTreeSha256": "a60dfbda11929fdb0af2c2d0966fc898ca34aed3dd6fb4363e44d001fae5e28b",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 12,
+          "sourceSlug": "physth-aprv",
+          "sourceSha256": "d95a86fbb48886c31de937d81588680e5009121cdfef680cedd21b30f2047d10",
+          "sourceXPath": "/dokumente/norm[40]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "a68004cb4863fb8d81b7c3b5f5cc2cb665088caac2c7367040a6e4c0c57f0c12",
+          "characters": 1067,
+          "id": "de-gii-physth-aprv-20260506175945-d95a86fbb488",
+          "sourcePosition": "/dokumente/children/78/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "ac949660f6a5176f99799b8749c83f537df041adc1d11bfe72d0e57fa2d07ba7",
+          "sourceTreeSha256": "a60dfbda11929fdb0af2c2d0966fc898ca34aed3dd6fb4363e44d001fae5e28b",
+          "decision": "omit-table",
+          "reason": "Three aligned examination-component/grade rows inside the certificate. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 13,
+          "sourceSlug": "physth-aprv",
+          "sourceSha256": "d95a86fbb48886c31de937d81588680e5009121cdfef680cedd21b30f2047d10",
+          "sourceXPath": "/dokumente/norm[41]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "9d7b0403e936b59488c0c449db632ede1cf5c860a50c33e1fd307ee18a253200",
+          "characters": 726,
+          "id": "de-gii-physth-aprv-20260506175945-d95a86fbb488",
+          "sourcePosition": "/dokumente/children/80/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "240b1b83647d7df7593e25eebc1d9c460f3aa73852307206de35b943845142b4",
+          "sourceTreeSha256": "a60dfbda11929fdb0af2c2d0966fc898ca34aed3dd6fb4363e44d001fae5e28b",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-podaprv-20230930213501-b00e0b4fc7cf",
+      "sourceSlug": "podaprv",
+      "sourceSha256": "b00e0b4fc7cfa4ef8aa109acff6ff13e8d3c756f35dac9c788b47ed82bf4baf9",
+      "sourceTreeSha256": "985df227e876af626bcd3f849c4c3fb333b7e19ac1ced46a53b9b18205c56290",
+      "decisions": [
+        {
+          "case": 14,
+          "sourceSlug": "podaprv",
+          "sourceSha256": "b00e0b4fc7cfa4ef8aa109acff6ff13e8d3c756f35dac9c788b47ed82bf4baf9",
+          "sourceXPath": "/dokumente/norm[25]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "44d46f3ef0182a98656831570e320b6904e9132295e041236b7208163e16b6db",
+          "characters": 928,
+          "id": "de-gii-podaprv-20230930213501-b00e0b4fc7cf",
+          "sourcePosition": "/dokumente/children/48/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "b1e15c3faa50e332e97e96ad5bad5c31e3e4ac933d3327cfed51f0fe01dfa70e",
+          "sourceTreeSha256": "985df227e876af626bcd3f849c4c3fb333b7e19ac1ced46a53b9b18205c56290",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 15,
+          "sourceSlug": "podaprv",
+          "sourceSha256": "b00e0b4fc7cfa4ef8aa109acff6ff13e8d3c756f35dac9c788b47ed82bf4baf9",
+          "sourceXPath": "/dokumente/norm[26]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "3e4b8b0903dfe79240820ae4c5a90e60ba10b5182f22cf7a7738b412747572b1",
+          "characters": 1013,
+          "id": "de-gii-podaprv-20230930213501-b00e0b4fc7cf",
+          "sourcePosition": "/dokumente/children/50/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "2181ab1bd8a439c5c72b7723d28f3ab26a4eab4066e225f4a9cc2c31742bc573",
+          "sourceTreeSha256": "985df227e876af626bcd3f849c4c3fb333b7e19ac1ced46a53b9b18205c56290",
+          "decision": "omit-table",
+          "reason": "Three aligned examination-component/grade rows inside the certificate. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 16,
+          "sourceSlug": "podaprv",
+          "sourceSha256": "b00e0b4fc7cfa4ef8aa109acff6ff13e8d3c756f35dac9c788b47ed82bf4baf9",
+          "sourceXPath": "/dokumente/norm[27]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "30d3d4684d4344a8d75f4403fe064f2c366da294a3f9b4b2346fd63639a20508",
+          "characters": 1037,
+          "id": "de-gii-podaprv-20230930213501-b00e0b4fc7cf",
+          "sourcePosition": "/dokumente/children/52/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "ae0e37410dc6958db55aaa657875716a7519e7fdd27997d71ba00435019168e8",
+          "sourceTreeSha256": "985df227e876af626bcd3f849c4c3fb333b7e19ac1ced46a53b9b18205c56290",
+          "decision": "omit-table",
+          "reason": "Two aligned examination-component/grade rows inside the supplementary-examination certificate. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 17,
+          "sourceSlug": "podaprv",
+          "sourceSha256": "b00e0b4fc7cfa4ef8aa109acff6ff13e8d3c756f35dac9c788b47ed82bf4baf9",
+          "sourceXPath": "/dokumente/norm[28]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "70888bea41ce976f7e71496d0e3dd2364a20090ab130225c627331ed90af3f44",
+          "characters": 648,
+          "id": "de-gii-podaprv-20230930213501-b00e0b4fc7cf",
+          "sourcePosition": "/dokumente/children/54/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "25180aa1fd08c6d81ed8304eb537d5667428ddb72abe4776b7718f5a19280df3",
+          "sourceTreeSha256": "985df227e876af626bcd3f849c4c3fb333b7e19ac1ced46a53b9b18205c56290",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-prv-20231231214223-fed95f43ea53",
+      "sourceSlug": "prv",
+      "sourceSha256": "fed95f43ea530775f54c37da394636f6e4ed9b4829142c24073d277f1502ad1b",
+      "sourceTreeSha256": "1016487dd38ab2ea2628f0f06efbafd6fff27f8e1ca00715f8dba6c5a3d4a6d0",
+      "decisions": [
+        {
+          "case": 18,
+          "sourceSlug": "prv",
+          "sourceSha256": "fed95f43ea530775f54c37da394636f6e4ed9b4829142c24073d277f1502ad1b",
+          "sourceXPath": "/dokumente/norm[15]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "808814e30daf2a2277c70d1be5f5e8a479c476a0f8868777eac60e0a9df2b097",
+          "characters": 644,
+          "id": "de-gii-prv-20231231214223-fed95f43ea53",
+          "sourcePosition": "/dokumente/children/28/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "e9806a65be43ad341f6178044be776f1874de6652a9e29951730eba916a9a1b9",
+          "sourceTreeSha256": "1016487dd38ab2ea2628f0f06efbafd6fff27f8e1ca00715f8dba6c5a3d4a6d0",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-pta-aprv-20260921215505-79da5d64861d",
+      "sourceSlug": "pta-aprv",
+      "sourceSha256": "79da5d64861db80c3ec05a9f710b349dc58f7a85a3e99d8d83e936b6a7b4af00",
+      "sourceTreeSha256": "022c8f90c8226d7d235b84f95d7a36e19c6f634da275006125d43cd55c25551e",
+      "decisions": [
+        {
+          "case": 19,
+          "sourceSlug": "pta-aprv",
+          "sourceSha256": "79da5d64861db80c3ec05a9f710b349dc58f7a85a3e99d8d83e936b6a7b4af00",
+          "sourceXPath": "/dokumente/norm[38]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "d33249194395f983e0c4adff17fb1b60fd83d130b94fc59ca9a1812115126411",
+          "characters": 1288,
+          "id": "de-gii-pta-aprv-20260921215505-79da5d64861d",
+          "sourcePosition": "/dokumente/children/74/children/1/children/0/children/0/children/0/children/0",
+          "subtreeSha256": "0e2f79c666a36f2d64aa4d533246dd8e127839073078677e4891d57bb58c2680",
+          "sourceTreeSha256": "022c8f90c8226d7d235b84f95d7a36e19c6f634da275006125d43cd55c25551e",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 20,
+          "sourceSlug": "pta-aprv",
+          "sourceSha256": "79da5d64861db80c3ec05a9f710b349dc58f7a85a3e99d8d83e936b6a7b4af00",
+          "sourceXPath": "/dokumente/norm[39]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "61298c65ac4a5bfefa531a9f443d4cdee851f6700bc6782e194b4b16d6d7e220",
+          "characters": 746,
+          "id": "de-gii-pta-aprv-20260921215505-79da5d64861d",
+          "sourcePosition": "/dokumente/children/76/children/1/children/0/children/0/children/0/children/0",
+          "subtreeSha256": "0dc91395c4d152b393899b38c8de4fb097f70395a3f8d2eb90a8e4189f37774d",
+          "sourceTreeSha256": "022c8f90c8226d7d235b84f95d7a36e19c6f634da275006125d43cd55c25551e",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 21,
+          "sourceSlug": "pta-aprv",
+          "sourceSha256": "79da5d64861db80c3ec05a9f710b349dc58f7a85a3e99d8d83e936b6a7b4af00",
+          "sourceXPath": "/dokumente/norm[40]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "21aab47a373f3ffdec1f9101632ad53dbb0a776d034039c658e16bf7d86f01a1",
+          "characters": 1506,
+          "id": "de-gii-pta-aprv-20260921215505-79da5d64861d",
+          "sourcePosition": "/dokumente/children/78/children/1/children/0/children/0/children/0/children/0",
+          "subtreeSha256": "cfda9668e84e05e6dac3f4600731e9c87e91bdd7605e3eecc52cabd31e298af7",
+          "sourceTreeSha256": "022c8f90c8226d7d235b84f95d7a36e19c6f634da275006125d43cd55c25551e",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 22,
+          "sourceSlug": "pta-aprv",
+          "sourceSha256": "79da5d64861db80c3ec05a9f710b349dc58f7a85a3e99d8d83e936b6a7b4af00",
+          "sourceXPath": "/dokumente/norm[41]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "14bffa0753aee137de0f66aa5560c5c6f0d04939422f698c428c4b9535bbb560",
+          "characters": 1966,
+          "id": "de-gii-pta-aprv-20260921215505-79da5d64861d",
+          "sourcePosition": "/dokumente/children/80/children/1/children/0/children/0/children/0/children/0",
+          "subtreeSha256": "c43359b7892b7fe25a18c27d1f9e51a791a3b86d843628b302299d132495a2d6",
+          "sourceTreeSha256": "022c8f90c8226d7d235b84f95d7a36e19c6f634da275006125d43cd55c25551e",
+          "decision": "omit-table",
+          "reason": "Aligned pharmaceutical examination-subject/grade rows inside the certificate. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 23,
+          "sourceSlug": "pta-aprv",
+          "sourceSha256": "79da5d64861db80c3ec05a9f710b349dc58f7a85a3e99d8d83e936b6a7b4af00",
+          "sourceXPath": "/dokumente/norm[42]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "a8d743a9b97561bc7108eacc6764263536e53fdbe045b5e7141c92fe543b4096",
+          "characters": 1007,
+          "id": "de-gii-pta-aprv-20260921215505-79da5d64861d",
+          "sourcePosition": "/dokumente/children/82/children/1/children/0/children/0/children/0/children/0",
+          "subtreeSha256": "e8d2895057066830594e11d374df4b107658a520e71a358b79b08075208301f8",
+          "sourceTreeSha256": "022c8f90c8226d7d235b84f95d7a36e19c6f634da275006125d43cd55c25551e",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        },
+        {
+          "case": 24,
+          "sourceSlug": "pta-aprv",
+          "sourceSha256": "79da5d64861db80c3ec05a9f710b349dc58f7a85a3e99d8d83e936b6a7b4af00",
+          "sourceXPath": "/dokumente/norm[43]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "14a4e0c81e203a675098d367a2c64e799a6011a09e299210d68b25a8d6633eb1",
+          "characters": 981,
+          "id": "de-gii-pta-aprv-20260921215505-79da5d64861d",
+          "sourcePosition": "/dokumente/children/84/children/1/children/0/children/0/children/0/children/0",
+          "subtreeSha256": "4a841388f453f79aa28ca402f3d02920087c67a2e1a9c2c3b00f72028547a0c5",
+          "sourceTreeSha256": "022c8f90c8226d7d235b84f95d7a36e19c6f634da275006125d43cd55c25551e",
+          "decision": "retain",
+          "reason": "Plain textual certificate, sequential register fields or signature block. Literal dates, dotted fields, a single overall grade, side-by-side date/place labels and ordinary headings are not by themselves a table or displayed formula. Retain exact source text and genuine form instructions."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-rav-1994-20260506175402-c0542cd2f50d",
+      "sourceSlug": "rav_1994",
+      "sourceSha256": "c0542cd2f50d1e4d386b783e6dcc26824f9e36bcf07ac40f58fd243e5a452e4c",
+      "sourceTreeSha256": "b2e9c2091dfa13595ffa94ee2582693a7f8c02597f45465f16694dc8d78be889",
+      "decisions": [
+        {
+          "case": 25,
+          "sourceSlug": "rav_1994",
+          "sourceSha256": "c0542cd2f50d1e4d386b783e6dcc26824f9e36bcf07ac40f58fd243e5a452e4c",
+          "sourceXPath": "/dokumente/norm[7]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "ba1be24fe7ec6a0b479c7febeec51520760139649a45718aacb5e608182d4349",
+          "characters": 849,
+          "id": "de-gii-rav-1994-20260506175402-c0542cd2f50d",
+          "sourcePosition": "/dokumente/children/12/children/1/children/0/children/0/children/0/children/2",
+          "subtreeSha256": "34980a34e386144d944d7ae256e52a40a83979c1a62aa606afe591ec2c275e3f",
+          "sourceTreeSha256": "b2e9c2091dfa13595ffa94ee2582693a7f8c02597f45465f16694dc8d78be889",
+          "decision": "omit-table",
+          "reason": "Eight aligned date-period/coefficient rows, not a displayed equation. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-rechpensv-20231231214155-8101cf9424c6",
+      "sourceSlug": "rechpensv",
+      "sourceSha256": "8101cf9424c6a2cea33da5152a5848225f7de27da7e1dbe00183d61dbbf4de75",
+      "sourceTreeSha256": "06cf97a391df386e384884822120acd21869d2d060cc52008367117a95655bb9",
+      "decisions": [
+        {
+          "case": 26,
+          "sourceSlug": "rechpensv",
+          "sourceSha256": "8101cf9424c6a2cea33da5152a5848225f7de27da7e1dbe00183d61dbbf4de75",
+          "sourceXPath": "/dokumente/norm[58]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "1a168930b6392491f777e2e45cc3d948d429b605be559c9260a2a852ddfceca1",
+          "characters": 9500,
+          "id": "de-gii-rechpensv-20231231214155-8101cf9424c6",
+          "sourcePosition": "/dokumente/children/114/children/1/children/0/children/0/children/0/children/2",
+          "subtreeSha256": "ecb5ad6515fccc8e390c68d3bc13156161b9892469d8b74d1ef43ed26cf46481",
+          "sourceTreeSha256": "06cf97a391df386e384884822120acd21869d2d060cc52008367117a95655bb9",
+          "decision": "omit-table",
+          "reason": "Multi-column pension-fund profit-and-loss statement with Euro columns, totals and internal instructions/notes. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-rheinlotso-20220802213018-ba7b1a71d7f7",
+      "sourceSlug": "rheinlotso",
+      "sourceSha256": "ba7b1a71d7f7a56b8d02ac948d311d0e391228b216debb1ec5e2decb196661f7",
+      "sourceTreeSha256": "04cf2a0db34928f15dd195ad972a974286d983cd50f91dfc1c360e5e7739cd90",
+      "decisions": [
+        {
+          "case": 27,
+          "sourceSlug": "rheinlotso",
+          "sourceSha256": "ba7b1a71d7f7a56b8d02ac948d311d0e391228b216debb1ec5e2decb196661f7",
+          "sourceXPath": "/dokumente/norm[25]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "769a7a6a2e27f50b2f2c9172cbd41529fe47774d7048d73d8c0bb4a9ff95c0e5",
+          "characters": 4839,
+          "id": "de-gii-rheinlotso-20220802213018-ba7b1a71d7f7",
+          "sourcePosition": "/dokumente/children/48/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "df469e1aa641b8f1bb0e661eb86ad1f5c43726e3e19c916aea5757f573b58cc0",
+          "sourceTreeSha256": "04cf2a0db34928f15dd195ad972a974286d983cd50f91dfc1c360e5e7739cd90",
+          "decision": "omit-table",
+          "reason": "Boxed multi-page voyage-record form, including internal form-use instructions. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        },
+        {
+          "case": 28,
+          "sourceSlug": "rheinlotso",
+          "sourceSha256": "ba7b1a71d7f7a56b8d02ac948d311d0e391228b216debb1ec5e2decb196661f7",
+          "sourceXPath": "/dokumente/norm[27]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "d653eedb9693224d1895b7c9eb392eee6ce3b3213571f2895f0c470ebc20f5e5",
+          "characters": 11032,
+          "id": "de-gii-rheinlotso-20220802213018-ba7b1a71d7f7",
+          "sourcePosition": "/dokumente/children/52/children/1/children/0/children/0/children/0/children/4",
+          "subtreeSha256": "e7d37c8ec8dda6648daba9d410a04542874bf576c403277bd5eb06daeffdf135",
+          "sourceTreeSha256": "04cf2a0db34928f15dd195ad972a974286d983cd50f91dfc1c360e5e7739cd90",
+          "decision": "omit-table",
+          "reason": "Boxed multi-page multilingual pilot-licence form with aligned cells and fields. Entire identified pre subtree omitted at its source position, including internal labels/instructions/notes. Consult the full official source; adjacent text outside this subtree retained."
+        }
+      ]
+    }
+  ],
+  "policy": "Every eligible pre explicitly bound to source/tree/XPath/subtree/text hashes.16 actual fee/coefficient/grade/financial/medical/boxed table-form layouts omitted in full at exact source positions;12 plain certificates/register/signature blocks retained.364 pre already inside structured exclusions remain excluded. Old published originals and all historical rendering bytes unchanged."
+}

@@ -8,18 +8,21 @@ def save(p,v):p.write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n',encodi
 def sha(b):return hashlib.sha256(b).hexdigest()
 registry=load(ROOT/'content/documents.json');documents=registry['documents'];release=load(ROOT/'content/release.json')
 assert len(documents)==registry['totalDocuments'] and len({d['id'] for d in documents})==len(documents)
-initial=load(ROOT/'catalog-shards/de02-20261213-batch6.json');assert initial['totalDocuments']==500 and initial['documents']==documents[:500] and len(documents)==2000
+initial=load(ROOT/'catalog-shards/de02-20261213-batch6.json');assert initial['totalDocuments']==500 and initial['documents']==documents[:500] and len(documents)==2500
 assert sha((ROOT/'catalog-shards/de02-20261213-batch6.json').read_bytes())=='4fa25048a0ef45e1f4892259e95a977853df3dfb5d118cc345c4003d06825151'
 assert sha((ROOT/'content/semantic-layout-review-batch6.json').read_bytes())=='0ea23866146ce034f3016d1b0cb8dd103a08407fefb47e44695087a96db2c2b5'
-nextpart=load(ROOT/'catalog-shards/de02-20261213-batch7.json');assert nextpart['totalDocuments']==500 and nextpart['documents']==documents[500:1000] and len(documents)==2000
+nextpart=load(ROOT/'catalog-shards/de02-20261213-batch7.json');assert nextpart['totalDocuments']==500 and nextpart['documents']==documents[500:1000] and len(documents)==2500
 assert sha((ROOT/'catalog-shards/de02-20261213-batch7.json').read_bytes())=='b7874f2809307512a4ca795f5eb51946199edb04380ce728a06d3fad6ee741b4'
 assert sha((ROOT/'content/semantic-layout-review-batch7.json').read_bytes())=='ac6412971c8708e13224407e6e3e46e30fe2c57bdf7a35ce2dedd79924ee802a'
-batch8part=load(ROOT/'catalog-shards/de02-20261213-batch8.json');assert batch8part['totalDocuments']==500 and batch8part['documents']==documents[1000:1500] and len(documents)==2000
+batch8part=load(ROOT/'catalog-shards/de02-20261213-batch8.json');assert batch8part['totalDocuments']==500 and batch8part['documents']==documents[1000:1500] and len(documents)==2500
 assert sha((ROOT/'catalog-shards/de02-20261213-batch8.json').read_bytes())=='86fc076530fc9ce2b002d496420c08eb8c3c4466e1171171d4d0a4a2415220a4'
 assert sha((ROOT/'content/semantic-layout-review-batch8.json').read_bytes())=='95496faaa38aca2c8afb37a93c8edc1765a75e233c1aed8afbb08a9812d52e01'
-batch9part=load(ROOT/'catalog-shards/de02-20261213-batch9.json');assert batch9part['totalDocuments']==500 and batch9part['documents']==documents[1500:2000] and len(documents)==2000
+batch9part=load(ROOT/'catalog-shards/de02-20261213-batch9.json');assert batch9part['totalDocuments']==500 and batch9part['documents']==documents[1500:2000] and len(documents)==2500
 assert sha((ROOT/'catalog-shards/de02-20261213-batch9.json').read_bytes())=='efdf25da8c6c49ef617bc58dc55ff7ea1cba2a2cf2b257ae667c95c2f03ff5ac'
 assert sha((ROOT/'content/semantic-layout-review-batch9.json').read_bytes())=='93199657a477f0b9e00afcfda4b43726deedf6e393fef85bb180edf0b1f5b419'
+batch10part=load(ROOT/'catalog-shards/de02-20261213-batch10.json');assert batch10part['totalDocuments']==500 and batch10part['documents']==documents[2000:2500] and len(documents)==2500
+assert sha((ROOT/'catalog-shards/de02-20261213-batch10.json').read_bytes())=='b7c35e7fea33e7beef781965e131f3ab7db3e4f841b6ab3fcd7e1463fd76361a'
+assert sha((ROOT/'content/semantic-layout-review-batch10.json').read_bytes())=='d594484c58234cdd235fb0535ae34a2b7a3c5e6b9d1c6f821282bccfa7d6863c'
 prefix=(ROOT/'templates/page-prefix.tpl').read_text(encoding='utf-8');suffix=(ROOT/'templates/page-suffix.tpl').read_text(encoding='utf-8')
 languages={'ko':('', '독일 법령'),'en':('en/','German legislation'),'zh':('zh/','德国法规'),'es':('es/','Legislación alemana'),'de':('de/','Deutsche Gesetze')}
 def page(title,canonical,lang,body):
@@ -50,7 +53,7 @@ for d in documents:
     pending[d['localPath']]=html
 groups={}
 for d in documents:groups.setdefault((d['lawIdentifier'],d['sourceSha256']),[]).append(d)
-assert len(groups)==2000
+assert len(groups)==2500
 preferred=[next((d for d in reversed(group) if d.get('renderingRevision')),group[0]) for group in groups.values()]
 items=''
 for group in groups.values():
