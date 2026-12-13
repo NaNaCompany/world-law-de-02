@@ -1,0 +1,7 @@
+# German official-source law texts, shard2
+
+This repository contains500 additional distinct official-source German snapshots:498 retain normative text and2 are explicitly marked source-only excerpts. Earlier2100 sources/2112 rendering records remain immutable in world-law-de. The official consolidated XML is non-authentic, and each record preserves its own original execution/build/retrieval/source facts without certifying commencement, current legal force or national completeness.
+
+Bodies retain exact source leaf order/parents/attributes. Figures, tables, formulas, external files and source editorial annotations are omitted at their positions. Eight pre cases were individually classified:2 tables and5 formula blocks omitted,1 plain vote-question retained. Official promulgation/adoption/assent and presidential award-statute approval are source-bound; no blanket licence for private company/association writings, referenced standards or medal artwork is asserted. Source links, transformation and omission notices are required.
+
+Build: `python scripts/build_site.py`. Check: `python scripts/validate_site.py`; private source reprojection accepts the external task path. All505 HTML pages retain GA4/GTM/noscript, Cloudflare, AdSense, stable book loader and a local-host CSP guard. Uploaded files, passwords and user search/input data are never sent to integrations. Machine translations live in separate repositories and are labelled unofficial.

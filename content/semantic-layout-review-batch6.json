@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed",
+  "reviewedAt": "2026-12-13T15:54:05.780828+00:00",
+  "renderer": "de-xml-text-structure-v2",
+  "sourceQueueSha256": "d7d6e170116ac34b61aa2324940057be811f8e7a30a46976e9856784cf2da953",
+  "casesReviewed": 8,
+  "decisionCounts": {
+    "omit-table": 2,
+    "omit-formula": 5,
+    "retain": 1
+  },
+  "sourceRecordsReviewed": 5,
+  "sourceDocuments": [
+    {
+      "id": "de-gii-fleiausbv-2005-20260506175244-5201bde04fb6",
+      "sourceSlug": "fleiausbv_2005",
+      "sourceSha256": "5201bde04fb6aac64f43f2b6cf8ab516399e860fd677ff0e0d8cb305b2ab6f23",
+      "sourceTreeSha256": "586ee22711f571fe2a3dc729f0864e0f5224d03448449acb33b2ed1beea31403",
+      "decisions": [
+        {
+          "case": 1,
+          "sourceSlug": "fleiausbv_2005",
+          "sourceSha256": "5201bde04fb6aac64f43f2b6cf8ab516399e860fd677ff0e0d8cb305b2ab6f23",
+          "sourceXPath": "/dokumente/norm[14]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "1ee6852a3c110bef6b9a99676f84406ce8192db0278405684b377348b662ab86",
+          "characters": 26484,
+          "id": "de-gii-fleiausbv-2005-20260506175244-5201bde04fb6",
+          "sourcePosition": "/dokumente/children/26/children/1/children/0/children/0/children/0/children/2",
+          "subtreeSha256": "a3879d19e003e6e372de19fe4c26edef530bd13ecb35cc2161be14dd7ce7fe42",
+          "sourceTreeSha256": "586ee22711f571fe2a3dc729f0864e0f5224d03448449acb33b2ed1beea31403",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including text within that layout, omitted; adjacent text outside it retained."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-gassv-20260506174800-c66d98a09ce5",
+      "sourceSlug": "gassv",
+      "sourceSha256": "c66d98a09ce5c22d3e176220dbfafec3c8058a06c288e00c161a515dc73b0877",
+      "sourceTreeSha256": "5ce4f62dd840c4449950974a6ce36cfd06367d353a2ecabf51f4539f3f0c43d9",
+      "decisions": [
+        {
+          "case": 2,
+          "sourceSlug": "gassv",
+          "sourceSha256": "c66d98a09ce5c22d3e176220dbfafec3c8058a06c288e00c161a515dc73b0877",
+          "sourceXPath": "/dokumente/norm[11]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "9f27d6b1f43bbfb71d5a617d1588ea37a02a1a31b182dc30166269408ad4373f",
+          "characters": 4505,
+          "id": "de-gii-gassv-20260506174800-c66d98a09ce5",
+          "sourcePosition": "/dokumente/children/20/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "d459193d8e097a2cfec2780830390f86c1f715574124985b4e4f28e91e64a867",
+          "sourceTreeSha256": "5ce4f62dd840c4449950974a6ce36cfd06367d353a2ecabf51f4539f3f0c43d9",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including text within that layout, omitted; adjacent text outside it retained."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-gefbeitrv-1998-20260506175123-bb6f782eea31",
+      "sourceSlug": "gefbeitrv_1998",
+      "sourceSha256": "bb6f782eea313aa4fc4434172a1694fc35393360d847983822a5cf76b3f399b6",
+      "sourceTreeSha256": "a286c6b1b297db5319b51baa55755e62357426f20f0dd8bb156163592e5d0db7",
+      "decisions": [
+        {
+          "case": 3,
+          "sourceSlug": "gefbeitrv_1998",
+          "sourceSha256": "bb6f782eea313aa4fc4434172a1694fc35393360d847983822a5cf76b3f399b6",
+          "sourceXPath": "/dokumente/norm[3]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "176c7362e228fc45191f65d2a7499d096f8805ab177344dd214efd2c5ce8ff7f",
+          "characters": 31,
+          "id": "de-gii-gefbeitrv-1998-20260506175123-bb6f782eea31",
+          "sourcePosition": "/dokumente/children/4/children/1/children/0/children/0/children/0/children/2",
+          "subtreeSha256": "dba2ad5d9e8e30470880124c40ca48b0cb87a68288b4e6d03ddbbd07f298f2d0",
+          "sourceTreeSha256": "a286c6b1b297db5319b51baa55755e62357426f20f0dd8bb156163592e5d0db7",
+          "decision": "omit-formula",
+          "reason": "Displayed contribution-assessment equation or vertically aligned fraction; omit this exact mathematical block without reconstructing it."
+        },
+        {
+          "case": 4,
+          "sourceSlug": "gefbeitrv_1998",
+          "sourceSha256": "bb6f782eea313aa4fc4434172a1694fc35393360d847983822a5cf76b3f399b6",
+          "sourceXPath": "/dokumente/norm[3]/textdaten[1]/text[1]/Content[1]/P[1]/pre[2]",
+          "preTextSha256": "3da1cff64059f919d5ee238a2169cbc44b524b6c137767fdc6dd94773e57c0a0",
+          "characters": 28,
+          "id": "de-gii-gefbeitrv-1998-20260506175123-bb6f782eea31",
+          "sourcePosition": "/dokumente/children/4/children/1/children/0/children/0/children/0/children/4",
+          "subtreeSha256": "276946d9d6aa50ebc35c88682adb9c41f2dbdeb9ff78fc9632a2c7372152bfb9",
+          "sourceTreeSha256": "a286c6b1b297db5319b51baa55755e62357426f20f0dd8bb156163592e5d0db7",
+          "decision": "omit-formula",
+          "reason": "Displayed contribution-assessment equation or vertically aligned fraction; omit this exact mathematical block without reconstructing it."
+        },
+        {
+          "case": 5,
+          "sourceSlug": "gefbeitrv_1998",
+          "sourceSha256": "bb6f782eea313aa4fc4434172a1694fc35393360d847983822a5cf76b3f399b6",
+          "sourceXPath": "/dokumente/norm[3]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "3f46e0d0b186817135014bd7e304b128845e2dca9d2db6589a81f97654182204",
+          "characters": 90,
+          "id": "de-gii-gefbeitrv-1998-20260506175123-bb6f782eea31",
+          "sourcePosition": "/dokumente/children/4/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "42fa64d9be2ddb7aa286616aebf17da546df74e06cbae9af6a75f010dd0181ed",
+          "sourceTreeSha256": "a286c6b1b297db5319b51baa55755e62357426f20f0dd8bb156163592e5d0db7",
+          "decision": "omit-formula",
+          "reason": "Displayed contribution-assessment equation or vertically aligned fraction; omit this exact mathematical block without reconstructing it."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-gesamtbeitrv-1998-20130405125030-5c44fe3f8732",
+      "sourceSlug": "gesamtbeitrv_1998",
+      "sourceSha256": "5c44fe3f873282c991ecb2419f87edd71906124751b1003439434fd0fad53b58",
+      "sourceTreeSha256": "f8828cd0414c324acb1bf65d4398dbeedcc474b07f17aec25aa2b6b76792d399",
+      "decisions": [
+        {
+          "case": 6,
+          "sourceSlug": "gesamtbeitrv_1998",
+          "sourceSha256": "5c44fe3f873282c991ecb2419f87edd71906124751b1003439434fd0fad53b58",
+          "sourceXPath": "/dokumente/norm[4]/textdaten[1]/text[1]/Content[1]/P[1]/pre[1]",
+          "preTextSha256": "b88a90365a41881821accd7e489349b71f9dd8e53cd38f27e3dcd5a91c0c7534",
+          "characters": 122,
+          "id": "de-gii-gesamtbeitrv-1998-20130405125030-5c44fe3f8732",
+          "sourcePosition": "/dokumente/children/6/children/1/children/0/children/0/children/0/children/3",
+          "subtreeSha256": "2b8513a6e29edbbac07b9365962c89dc2e7fc7195bb25c29886295a37191c8cd",
+          "sourceTreeSha256": "f8828cd0414c324acb1bf65d4398dbeedcc474b07f17aec25aa2b6b76792d399",
+          "decision": "omit-formula",
+          "reason": "Displayed contribution-assessment equation or vertically aligned fraction; omit this exact mathematical block without reconstructing it."
+        },
+        {
+          "case": 7,
+          "sourceSlug": "gesamtbeitrv_1998",
+          "sourceSha256": "5c44fe3f873282c991ecb2419f87edd71906124751b1003439434fd0fad53b58",
+          "sourceXPath": "/dokumente/norm[4]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "9fca2f95bea4e00ec6728c44af9523cc69ba8e33fc8b5b85fd985641fb25afb8",
+          "characters": 86,
+          "id": "de-gii-gesamtbeitrv-1998-20130405125030-5c44fe3f8732",
+          "sourcePosition": "/dokumente/children/6/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "84923389c0b9492ab39efb081eb6b8274747b956d4159a339e15a88d81396bbb",
+          "sourceTreeSha256": "f8828cd0414c324acb1bf65d4398dbeedcc474b07f17aec25aa2b6b76792d399",
+          "decision": "omit-formula",
+          "reason": "Displayed contribution-assessment equation or vertically aligned fraction; omit this exact mathematical block without reconstructing it."
+        }
+      ]
+    },
+    {
+      "id": "de-gii-hav-20130405130336-4077adf483ac",
+      "sourceSlug": "hav",
+      "sourceSha256": "4077adf483ac62ffd26fc77b31302aa7896fb922d233099d6e17788b234c43cc",
+      "sourceTreeSha256": "0245959fad65125b065e84bedc7a0b5360c091b737e187f1dff00ef656d87fa6",
+      "decisions": [
+        {
+          "case": 8,
+          "sourceSlug": "hav",
+          "sourceSha256": "4077adf483ac62ffd26fc77b31302aa7896fb922d233099d6e17788b234c43cc",
+          "sourceXPath": "/dokumente/norm[9]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "71701bf80712f258ed88757aa2883afcf841aac8a7cbad615ac7d36c48ed8903",
+          "characters": 159,
+          "id": "de-gii-hav-20130405130336-4077adf483ac",
+          "sourcePosition": "/dokumente/children/16/children/1/children/0/children/0/children/1/children/2",
+          "subtreeSha256": "93af7891c0039bdcd161adb6e9576e81d81d2b715507ce9e0962bfe692f353e9",
+          "sourceTreeSha256": "0245959fad65125b065e84bedc7a0b5360c091b737e187f1dff00ef656d87fa6",
+          "decision": "retain",
+          "reason": "Plain textual certificate/signature fields, numbered reporting fields with literal units, or sequential section/paragraph headings. Dotted fill-in fields, side-by-side date/signature labels and literal unit exponents alone are not a table or a displayed equation."
+        }
+      ]
+    }
+  ],
+  "policy": "Explicit source-SHA/tree/XPath/subtree/text bound verdict for every eligible pre.7 visual/formula subtrees omitted;1 plain vote-question and response labels retained. No old source/rendering is modified."
+}
