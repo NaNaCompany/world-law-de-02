@@ -8,12 +8,15 @@ def save(p,v):p.write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n',encodi
 def sha(b):return hashlib.sha256(b).hexdigest()
 registry=load(ROOT/'content/documents.json');documents=registry['documents'];release=load(ROOT/'content/release.json')
 assert len(documents)==registry['totalDocuments'] and len({d['id'] for d in documents})==len(documents)
-initial=load(ROOT/'catalog-shards/de02-20261213-batch6.json');assert initial['totalDocuments']==500 and initial['documents']==documents[:500] and len(documents)==1000
+initial=load(ROOT/'catalog-shards/de02-20261213-batch6.json');assert initial['totalDocuments']==500 and initial['documents']==documents[:500] and len(documents)==1500
 assert sha((ROOT/'catalog-shards/de02-20261213-batch6.json').read_bytes())=='4fa25048a0ef45e1f4892259e95a977853df3dfb5d118cc345c4003d06825151'
 assert sha((ROOT/'content/semantic-layout-review-batch6.json').read_bytes())=='0ea23866146ce034f3016d1b0cb8dd103a08407fefb47e44695087a96db2c2b5'
-nextpart=load(ROOT/'catalog-shards/de02-20261213-batch7.json');assert nextpart['totalDocuments']==500 and nextpart['documents']==documents[500:1000] and len(documents)==1000
+nextpart=load(ROOT/'catalog-shards/de02-20261213-batch7.json');assert nextpart['totalDocuments']==500 and nextpart['documents']==documents[500:1000] and len(documents)==1500
 assert sha((ROOT/'catalog-shards/de02-20261213-batch7.json').read_bytes())=='b7874f2809307512a4ca795f5eb51946199edb04380ce728a06d3fad6ee741b4'
 assert sha((ROOT/'content/semantic-layout-review-batch7.json').read_bytes())=='ac6412971c8708e13224407e6e3e46e30fe2c57bdf7a35ce2dedd79924ee802a'
+batch8part=load(ROOT/'catalog-shards/de02-20261213-batch8.json');assert batch8part['totalDocuments']==500 and batch8part['documents']==documents[1000:1500] and len(documents)==1500
+assert sha((ROOT/'catalog-shards/de02-20261213-batch8.json').read_bytes())=='86fc076530fc9ce2b002d496420c08eb8c3c4466e1171171d4d0a4a2415220a4'
+assert sha((ROOT/'content/semantic-layout-review-batch8.json').read_bytes())=='95496faaa38aca2c8afb37a93c8edc1765a75e233c1aed8afbb08a9812d52e01'
 prefix=(ROOT/'templates/page-prefix.tpl').read_text(encoding='utf-8');suffix=(ROOT/'templates/page-suffix.tpl').read_text(encoding='utf-8')
 languages={'ko':('', '독일 법령'),'en':('en/','German legislation'),'zh':('zh/','德国法规'),'es':('es/','Legislación alemana'),'de':('de/','Deutsche Gesetze')}
 def page(title,canonical,lang,body):
@@ -33,14 +36,14 @@ for d in documents:
     article='<article lang="de" class="law-document"><p class="kind">'+escape(d['kind'])+'</p><h1>'+escape(d['title'])+'</h1><p class="scope">'+escape(d['versionLabel'])+'</p>'+metadata+body.decode('utf-8')+'</article>'
     footer='<footer><p>Partial unofficial text reproduction. Figures, tables, formulas, external files and source editorial notes are omitted at their source positions. Consult the full official source before relying on the text.</p><p class="attribution">Source: Gesetze im Internet (BMJV / BfJ). XML transformed into text by NaNa Law Library. Legislative wording: <a href="'+d['rightsUrl']+'">UrhG §5(1)</a>. Referenced private standards remain subject to §5(3). <a href="https://www.gesetze-im-internet.de/hinweise.html">Official edition and reuse guidance</a>. No government endorsement.</p><a href="'+BASE+'">German legislation</a> · <a href="https://nanalab.kr/world-law-portal/">World law portal</a></footer>'
     if d['kind']=='official-source-heading':
-        footer='<footer><p>Factual official-source title, edition and citation metadata only. The source XML supplies no normative body. No missing railway-rule, agreement or protocol wording is reproduced, translated or reconstructed; underlying text rights, legal form and current force are not certified.</p><p class="attribution">Source: <a href="'+d['sourcePage']+'">Gesetze im Internet (BMJV / BfJ)</a>. Factual metadata transformed by NaNa Law Library. <a href="https://www.gesetze-im-internet.de/hinweise.html">Official source and processing guidance</a>. Editorial notes are excluded. No government endorsement.</p><a href="'+BASE+'">German source directory</a> · <a href="https://nanalab.kr/world-law-portal/">World law portal</a></footer>'
+        footer='<footer><p>Factual official-source title, edition and citation metadata only. The source XML supplies no normative body. No unavailable tariff, implementing-provision or other underlying wording is reproduced, translated or reconstructed; underlying text rights, legal form and current force are not certified.</p><p class="attribution">Source: <a href="'+d['sourcePage']+'">Gesetze im Internet (BMJV / BfJ)</a>. Factual metadata transformed by NaNa Law Library. <a href="https://www.gesetze-im-internet.de/hinweise.html">Official source and processing guidance</a>. Editorial notes are excluded. No government endorsement.</p><a href="'+BASE+'">German source directory</a> · <a href="https://nanalab.kr/world-law-portal/">World law portal</a></footer>'
     html=page(d['title'],d['canonicalUrl'],'de',article+footer)
     target=ROOT/d['localPath'];target.parent.mkdir(exist_ok=True)
     if target.exists() and target.read_bytes()!=html.encode('utf-8'):raise AssertionError('Existing immutable source page would change')
     pending[d['localPath']]=html
 groups={}
 for d in documents:groups.setdefault((d['lawIdentifier'],d['sourceSha256']),[]).append(d)
-assert len(groups)==1000
+assert len(groups)==1500
 preferred=[next((d for d in reversed(group) if d.get('renderingRevision')),group[0]) for group in groups.values()]
 items=''
 for group in groups.values():
