@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed",
+  "reviewedAt": "2026-12-13T17:50:28.671680+00:00",
+  "renderer": "de-xml-text-structure-v2",
+  "sourceQueueSha256": "736563b93e2a3ff9e4a545e6c2db6a1a59ea728adc6a08fce8800609ba03ee8f",
+  "casesReviewed": 3,
+  "decisionCounts": {
+    "retain": 2,
+    "omit-table": 1
+  },
+  "sourceRecordsReviewed": 1,
+  "sourceDocuments": [
+    {
+      "id": "de-gii--lhaftbeschv-1996-20250923215503-998e6d995cbb",
+      "sourceSlug": "_lhaftbeschv_1996",
+      "sourceSha256": "998e6d995cbb03d7624c0ee4021f0cb59b24d0b0f08da1e3ecce7f43d8184064",
+      "sourceTreeSha256": "7ee3849ae0bb6d4a0b4285bf304e3ca67add441972c7d775fc1463b5b4f2130e",
+      "decisions": [
+        {
+          "case": 1,
+          "sourceSlug": "_lhaftbeschv_1996",
+          "sourceSha256": "998e6d995cbb03d7624c0ee4021f0cb59b24d0b0f08da1e3ecce7f43d8184064",
+          "sourceXPath": "/dokumente/norm[10]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "7cb2d66f21dd728bfa9dd8b5e8700c27f9a6ad2d30864f8c86d2c5bb8edbdda6",
+          "characters": 1431,
+          "id": "de-gii--lhaftbeschv-1996-20250923215503-998e6d995cbb",
+          "sourcePosition": "/dokumente/children/18/children/1/children/0/children/0/children/1/children/14",
+          "subtreeSha256": "015d1430353d534481a054890ed10a9cb5021be064368f817cb95902eed85cda",
+          "sourceTreeSha256": "7ee3849ae0bb6d4a0b4285bf304e3ca67add441972c7d775fc1463b5b4f2130e",
+          "decision": "retain",
+          "reason": "Plain textual certificate/signature fields, numbered reporting fields with literal units, or sequential section/paragraph headings. Dotted fill-in fields, side-by-side date/signature labels and literal unit exponents alone are not a table or a displayed equation."
+        },
+        {
+          "case": 2,
+          "sourceSlug": "_lhaftbeschv_1996",
+          "sourceSha256": "998e6d995cbb03d7624c0ee4021f0cb59b24d0b0f08da1e3ecce7f43d8184064",
+          "sourceXPath": "/dokumente/norm[11]/textdaten[1]/text[1]/Content[1]/P[2]/pre[1]",
+          "preTextSha256": "aa8dc2abcbb453dda7f13a61f1fc955541ff4b6adb8d9acd272579189f68f08d",
+          "characters": 1676,
+          "id": "de-gii--lhaftbeschv-1996-20250923215503-998e6d995cbb",
+          "sourcePosition": "/dokumente/children/20/children/1/children/0/children/0/children/1/children/8",
+          "subtreeSha256": "9bc092171448160355b366cec0de7d609ee2a92d7aa05b3e2bcf4f60b560720b",
+          "sourceTreeSha256": "7ee3849ae0bb6d4a0b4285bf304e3ca67add441972c7d775fc1463b5b4f2130e",
+          "decision": "omit-table",
+          "reason": "Source-aligned multi-column table, ASCII grid or boxed multi-cell form. Entire identified pre subtree, including labels/instructions within the form, omitted; adjacent text outside it retained. This is a partial reproduction; consult the complete official source."
+        },
+        {
+          "case": 3,
+          "sourceSlug": "_lhaftbeschv_1996",
+          "sourceSha256": "998e6d995cbb03d7624c0ee4021f0cb59b24d0b0f08da1e3ecce7f43d8184064",
+          "sourceXPath": "/dokumente/norm[11]/textdaten[1]/text[1]/Content[1]/P[2]/pre[2]",
+          "preTextSha256": "42cb86e18339812a9b360b467ca5918645954a3bf7b8b66dfd128e3fd9085d21",
+          "characters": 1427,
+          "id": "de-gii--lhaftbeschv-1996-20250923215503-998e6d995cbb",
+          "sourcePosition": "/dokumente/children/20/children/1/children/0/children/0/children/1/children/13",
+          "subtreeSha256": "b106aa02ec7025ef5cf0c8122d989de804933778339ce24362bbc40de5aa3f88",
+          "sourceTreeSha256": "7ee3849ae0bb6d4a0b4285bf304e3ca67add441972c7d775fc1463b5b4f2130e",
+          "decision": "retain",
+          "reason": "Plain textual certificate/signature fields, numbered reporting fields with literal units, or sequential section/paragraph headings. Dotted fill-in fields, side-by-side date/signature labels and literal unit exponents alone are not a table or a displayed equation."
+        }
+      ]
+    }
+  ],
+  "policy": "Explicit source-SHA/tree/XPath/subtree/text bound verdict for every eligible pre.1 boxed multi-column register table omitted at its exact source position;2 plain bilingual security-certificate/signature blocks retained. Original sources and all historical published renderings remain unchanged. No old source/rendering is modified."
+}

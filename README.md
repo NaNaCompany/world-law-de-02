@@ -9,3 +9,5 @@ Build: `python scripts/build_site.py`. Check: `python scripts/validate_site.py`;
 Batch7 adds500 reviewed originals (497 bodies/3 excerpts) with exact source-position omission notices and immutable prior pages/catalog. Shard2 now1000 records/1005 HTML; consult publication.json for exact scope counters.
 
 Batch 8 adds 500 reviewed official-source records: 398 retained bodies and 102 explicitly labelled source excerpts, including two factual-only headings. Shard 2 now has 1,500 records / 1,505 HTML. All previous pages and immutable catalog/semantic pins remain unchanged. Consult publication.json for exact counters and individual source pages for omission/edition limits.
+
+Batch 9 adds 500 reviewed official-source records: 484 retained bodies and 16 explicit source excerpts, including one factual-only legal-order heading. Shard 2 now has 2,000 records / 2,005 HTML. Every prior law page and immutable catalog/semantic pin is preserved; exact scope counters are in publication.json.
